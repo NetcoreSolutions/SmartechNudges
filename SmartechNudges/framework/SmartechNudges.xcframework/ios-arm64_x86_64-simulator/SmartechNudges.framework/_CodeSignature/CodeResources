@@ -54,47 +54,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		VlJFg1SFpPiJ0MKNUJId1kDVSa4=
+		7qvPpD7m9gxDp6R84Z/3WY0tElQ=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		NjQRG2lp+wvZygeMHZV2SuydgA0=
+		SHEkUPvFi4bowAmlchniYzi55s8=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		FlN4jd54BUn9xcz1jTt5eaRuVwM=
+		7zeQzDvQWOVLW6Mf2fZJoGMttzY=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0nqVxqQrreBPHF6eb3vORBkxzVY=
+		BrH4qpW9V2ry1KIZ/W2Ak9u5NKQ=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FlN4jd54BUn9xcz1jTt5eaRuVwM=
+		7zeQzDvQWOVLW6Mf2fZJoGMttzY=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		8rRxs9gmOEwUPYmdFOCZkGcuGrI=
+		ruu7eFU7up2V7fSnfqUSQm/Es2o=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		NjQRG2lp+wvZygeMHZV2SuydgA0=
+		SHEkUPvFi4bowAmlchniYzi55s8=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iE+d8tfK3Vy9Tg+/YgCFPrRC2x8=
+		/ue5J/RH1B+oDQ6POjdrzO36Xd4=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Qw9ASt3mnRVa2QYKZzSKRwJfNtA=
+		sNImpdB5JGwNkzWRo1Va4QLuuCk=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		iE+d8tfK3Vy9Tg+/YgCFPrRC2x8=
+		/ue5J/RH1B+oDQ6POjdrzO36Xd4=
 		</data>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		aAOV+cPHCmmOnHTb0PLad7yRFrk=
+		ZpYT5W8eupJSk5CU54xDrryZeZI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -399,70 +399,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cK3e4gVIxuHQcyyA5AI6rCbRwJOhO17A2BmQMylhwm0=
+			CZhVmeCXBfGPOZI/YPHjzRh9nkmGKFAYnV6vq7mMzvQ=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K9hOQro7VgYJepCdC2lbtL9/j440WngYELRLuILrX80=
+			gcvpvNRHZDECIZ6dLlz/kMaYE3uIDd4JTVUoWuMV3Ec=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8FuOdbQ2/BHn9O7zYeU4mtXgKojKFtRhDeF67O79nR0=
+			0bjMIJ4WYD2jln+vimMj3V1D1iDaCbUqGcyRIe53aBI=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K9hOQro7VgYJepCdC2lbtL9/j440WngYELRLuILrX80=
+			gcvpvNRHZDECIZ6dLlz/kMaYE3uIDd4JTVUoWuMV3Ec=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8ofIZOAXI5NV/VL5mrkG4DdxF+yNHpv6VtQq96L+dK8=
+			SH177hr8ZvaZ+nErFwRTU58M9UJG7jvyHgHzB4GLriI=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cK3e4gVIxuHQcyyA5AI6rCbRwJOhO17A2BmQMylhwm0=
+			CZhVmeCXBfGPOZI/YPHjzRh9nkmGKFAYnV6vq7mMzvQ=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zCfyamSE0v0ULXis9aHt/e+wj9jOdd0lSzPIIElKnZo=
+			+Y634czfNDgsg2abPDW4K2ctPCQsthU6zVn+LEPhMQg=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hWQulr4s4Jx92mB0yIOOOMdR1SYJ9Z0qnLwZ8tOTfk8=
+			DqTl7hp/Zz17jDVXicLMkwP5XyBjtVQga3KMLAlFPao=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zCfyamSE0v0ULXis9aHt/e+wj9jOdd0lSzPIIElKnZo=
+			+Y634czfNDgsg2abPDW4K2ctPCQsthU6zVn+LEPhMQg=
 			</data>
 		</dict>
 		<key>Modules/SmartechNudges.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VweeG1DJBxfbGqzSD/tGSkWrVwTgwPPI78DA7W9kowY=
+			Gc1HYPnqMMT03gqXRoJarvekoqJfjOI/AMPA2RWR49k=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
